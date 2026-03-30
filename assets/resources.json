@@ -1,0 +1,22 @@
+[
+  {
+    "title": "Coping with Stress",
+    "url": "https://example.com/article1",
+    "type": "article"
+  },
+  {
+    "title": "Mindfulness Podcast",
+    "url": "https://example.com/podcast1",
+    "type": "podcast"
+  },
+  {
+    "title": "Gratitude Practices",
+    "url": "https://example.com/article2",
+    "type": "article"
+  },
+  {
+    "title": "Recovery Stories",
+    "url": "https://example.com/podcast2",
+    "type": "podcast"
+  }
+]
